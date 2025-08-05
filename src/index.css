@@ -1,0 +1,138 @@
+@import"https://fonts.googleapis.com/css2?family=Lobster&family=Quicksand:wght@400;500;600&display=swap";* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+body {
+    background-color: #dfdfdf;
+    color: #222;
+    font-family: Quicksand,sans-serif;
+    font-weight: 500
+}
+
+header {
+    margin: 4rem 0
+}
+
+.container {
+    width: 85%;
+    max-width: 920px;
+    margin: auto
+}
+
+.btn {
+    color: #fff;
+    background-color: #ed3b2e;
+    padding: .5rem .75rem;
+    border: none;
+    border-radius: 6px
+}
+
+.bike--app {
+    display: grid;
+    justify-items: center;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 4rem
+}
+
+@media (min-width: 860px) {
+    .bike--app {
+        grid-template-columns:1fr 1fr
+    }
+}
+
+.bike--card {
+    background-color: #fff;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    position: relative;
+    transition: .2s ease-in-out
+}
+
+.bike--card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 1px 12px #0000001a,0 2px 8px #0000001a
+}
+
+.bike__img {
+    max-height: 300px;
+    overflow: hidden
+}
+
+.bike__img>img {
+    width: 100%
+}
+
+.bike__body {
+    padding: 1rem
+}
+
+.bike__header {
+    margin-bottom: .75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.bike__header>h1 {
+    font-family: Lobster,cursive;
+    font-size: 2.2rem
+}
+
+.bike__price {
+    background-color: #d8d8d8;
+    color: #000;
+    font-size: .8rem;
+    padding: .35rem .75rem;
+    border-radius: 8px
+}
+
+.bike__body>p {
+    font-size: .9rem
+}
+
+.readMore__btn {
+    background-color: transparent;
+    color: #00909e;
+    font-size: .9rem;
+    padding: 0 .5rem;
+    border: none
+}
+
+.remove-btn {
+    border-radius: 50px;
+    padding: 1.5rem 1rem;
+    font-size: 1.75rem;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: none;
+    box-shadow: 0 1px 12px #0000001a,0 2px 8px #0000001a
+}
+
+.remove-btn span {
+    padding: 0;
+    margin: 0;
+    line-height: 0
+}
+
+.bike--card:hover .remove-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.clear {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 4rem
+}
+
+.clear-btn {
+    font-size: 1.5rem;
+    padding: .75rem 2rem
+}
